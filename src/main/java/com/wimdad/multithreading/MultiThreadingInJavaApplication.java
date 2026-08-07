@@ -9,5 +9,4 @@ public class MultiThreadingInJavaApplication {
     public static void main(String[] args) {
         SpringApplication.run(MultiThreadingInJavaApplication.class, args);
     }
-
 }
